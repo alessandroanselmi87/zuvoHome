@@ -840,9 +840,9 @@ class VideoPage {
                             <span class="value">${this.getChannels(movie.streamdetails.audio)}</span>
                         </div>
                         <div class="movieinfo">
-                            <span class="label">IMDB:</span>
+                            <span class="label">TMDb:</span>
                             <span class="value">
-                                <a href="http://www.imdb.com/title/${movie.imdbnumber}">IMDB</a>
+                                <a href="https://www.themoviedb.org/movie/${movie.imdbnumber}" target="_blank">TMDb</a>
                             </span>
                         </div>
                         <div class="movieinfo filelink">
