@@ -36,6 +36,9 @@ class Modal {
             $(`#${this.id}`).modal('hide');
             $(`#${this.id}`).remove();
         });
-    }
 
+        Utils.onHideModal(`#${this.id}`, (event) => {
+            $(`#${this.id}`).remove();
+        });
+    }
 }

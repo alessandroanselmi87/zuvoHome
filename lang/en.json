@@ -2,6 +2,8 @@
     "lang": "it",
     "title": "ZuvoHome",
     "save": "Save",
+    "default": "Default",
+    "select": "Select",
     "information": "Informations",
     "tooltip": {
         "info": "Informations",
@@ -34,6 +36,12 @@
         "title": "ZuvoHome",
         "initialPage": "Home",
         "information": "Informations",
+        "addon": {
+            "title": "Addon available",
+            "name": "Name",
+            "author": "Author",
+            "version": "Version"
+        },
         "music": {
             "title": "Music",
             "artists": {

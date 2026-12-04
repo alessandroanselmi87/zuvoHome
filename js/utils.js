@@ -11,6 +11,21 @@ class Utils {
             });
     }
 
+    static onHideModal(selector, callback) {
+        $(selector).on('hidden.bs.modal', (e) => {
+            callback(e);
+        });
+    }
+
+    static onKeyUp(selector, callback) {
+        $(document)
+            .off('keyup', selector)
+            .on("keyup", selector, (e) => {
+                e.preventDefault();
+                callback(e);
+            });
+    }
+
     static onShowTab(selector, callback) {
         $(document).on('shown.bs.tab', (event) => {
             event.preventDefault();

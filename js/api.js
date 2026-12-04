@@ -1497,7 +1497,7 @@ class Api {
         };
         return new Promise((resolve, reject) => {
             Xbmc.send(JSON.stringify(command)).then(result => {
-                Utils.getNotifications(Translation.get('aleret.saved', 'Saved Successfully'));
+                Utils.getNotifications(Translation.get('alert.saved', 'Saved Successfully'));
                 resolve(result);
             }).catch(error => reject(error));
         });

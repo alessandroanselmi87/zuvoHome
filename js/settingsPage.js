@@ -354,7 +354,7 @@ class SettingsPage {
                 if (result.result && result.result.addons && result.result.addons.length) {
                     let body = `
                         <div>
-                            <div>Available Addons</div>
+                            <div>${Translation.get('gui.addon.title', 'Addon Available')}</div>
                             <div class="addonsList">
                     `;
 
@@ -363,20 +363,20 @@ class SettingsPage {
                                 <div class="addonsList__content">
                                     <div class="switchTo">
                                         <a href="#" id="${this.getId(addon.addonid)}" data-value="${addon.addonid}" class="switchTo__btn ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false">
-                                            <span class="ui-button-text">Select</span>
+                                            <span class="ui-button-text">${Translation.get('select', 'Select')}</span>
                                         </a>
                                     </div>
                                     <img src="${Utils.kodiImageToUrl(addon.thumbnail)}">
                                     <div class="movieinfo">
-                                        <span class="label">Name:</span>
+                                        <span class="label">${Translation.get('gui.addon.name', 'Name')}:</span>
                                         <span class="value">${addon.name}</span>
                                     </div>
                                     <div class="movieinfo">
-                                        <span class="label">Author:</span>
+                                        <span class="label">${Translation.get('gui.addon.author', 'Author')}:</span>
                                         <span class="value">${addon.author}</span>
                                     </div>
                                     <div class="movieinfo">
-                                        <span class="label">Version:</span>
+                                        <span class="label">${Translation.get('gui.addon.version', 'Version')}:</span>
                                         <span class="value">${addon.version}</span>
                                     </div>
                                 </div>
@@ -390,7 +390,7 @@ class SettingsPage {
 
                     new Modal({
                         id: 'modalAddonItem',
-                        title: 'Addons',
+                        title: `${Translation.get('gui.addon.title', 'Addon Available')}`,
                         body,
                     });
 
@@ -405,7 +405,7 @@ class SettingsPage {
                     let body = `${Translation.get('gui.settings.error')}`;
                     new Modal({
                         id: 'modalAddonItem',
-                        title: 'Addons',
+                        title: `${Translation.get('gui.addon.title', 'Addon Available')}`,
                         body,
                     });
                 }
@@ -434,7 +434,7 @@ class SettingsPage {
                 } else if ($formItemElement.hasClass('formItem__select')) {
                     value = $formItemElement.val();
                 } else if ($formItemElement.hasClass('formItem__number')) {
-                    value = $formItemElement.val();
+                    value = parseFloat($formItemElement.val());
                 } else if ($formItemElement.hasClass('formItem__btn')) {
                     value = $formItemElement.val();
                 }
@@ -465,8 +465,8 @@ class SettingsPage {
                     ${this.loadFormItem(setting)}
                 </td>
                 <td>
-                    <button type="button" class="saveBtnSettings">Save</button>
-                    <button type="button" class="defaultBtnSettings" data-default="${setting.default}">Default</button>
+                    <button type="button" class="saveBtnSettings">${Translation.get('save', 'Save')}</button>
+                    <button type="button" class="defaultBtnSettings" data-default="${setting.default}">${Translation.get('default', 'Default')}</button>
                 </td>
             </tr>
         `;

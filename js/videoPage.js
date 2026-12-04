@@ -1579,16 +1579,16 @@ class VideoPage {
                 const sources = result.result.sources;
                 sources.forEach(item => {
                     const element = `
-                        <li class="fileElement rowItem">
+                        <div class="file rowItem">
                             <a href="#" data-file="${item.file}" class="rowItem__link">
                                 <i class="fa-solid fa-folder-open rowItem__icon"></i>
                                 <span class="rowItem__span">${item.label}</span>
                             </a>
-                        </li>
+                        </div>
                     `;
                     $('.page3 .content').append(element);
 
-                    Utils.onClick('.fileElement a', (event) => {
+                    Utils.onClick('.file a', (event) => {
                         const $element = $(event.currentTarget);
                         this.loadFilesVideo($element.data('file'), $element.find('.rowItem__span').text(), 3);
                     });

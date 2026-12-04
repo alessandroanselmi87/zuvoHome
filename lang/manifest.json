@@ -11,6 +11,10 @@
         {
             "label": "CineWave",
             "value": "page2"
+        },
+        {
+            "label": "Emerald & Golden",
+            "value": "page3"
         }
     ],
     "pages": [
