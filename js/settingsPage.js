@@ -26,7 +26,7 @@ class SettingsPage {
             let array = document.cookie.split(';');
             array.forEach(item => {
                 let element = item.split('=');
-                if (element[0] === 'lang') {
+                if (element[0].trim() === 'lang') {
                     lang = element[1];
                 }
             });
