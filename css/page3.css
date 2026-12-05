@@ -81,6 +81,10 @@ body {
     transition: color 0.2s ease;
 }
 
+#breadcrumbMenu a:first-child .breadcrumbIcon {
+    display: none;
+}
+
 #breadcrumbMenu a:hover {
     color: var(--gold-light);
 }
